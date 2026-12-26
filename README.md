@@ -65,7 +65,7 @@ Test calls were played from a laptop with a synthetic voice, and the phone logs 
 | | Before | After |
 |---|---|---|
 | Google receives the audio and recognises the phrase | No | Yes |
-| DSP triggers, repeated calls at the same volume | not measured | 12 of 12 |
+| DSP triggers on repeated calls | 4 of 4 (laptop volume 100) | 12 of 12 (laptop volume 40) |
 
 After a reboot, 3 of 4 calls triggered. Very quiet playback was sometimes missed. The synthetic voice was correctly rejected because it did not match the enrolled voice. The phone's owner then confirmed it works at 50 cm and 2 m.
 

@@ -65,7 +65,7 @@ Câu gọi được phát từ laptop bằng giọng máy, kết quả đọc t�
 | | Trước | Sau |
 |---|---|---|
 | Google nhận được tiếng và nhận ra câu gọi | Không | Có |
-| Chip bắt được khi gọi lặp ở cùng âm lượng | chưa đo | 12/12 |
+| Chip bắt được khi gọi lặp | 4/4 (âm lượng laptop 100) | 12/12 (âm lượng laptop 40) |
 
 Sau khi khởi động lại, chip bắt được 3/4 lần. Tiếng phát rất nhỏ thì có lúc trượt. Giọng máy bị Google từ chối là đúng, vì không khớp giọng đã đăng ký. Chủ máy sau đó xác nhận gọi ở 50 cm và 2 m đều ổn.
 
